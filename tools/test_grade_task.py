@@ -1,5 +1,8 @@
 import unittest
-from grade_task import grade
+if __package__:
+    from .grade_task import grade
+else:
+    from grade_task import grade
 
 
 class Grade(unittest.TestCase):
